@@ -1,20 +1,20 @@
 {
-  "countedAt": "2026-12-05T13:43:17.941Z",
+  "countedAt": "2026-12-06T13:55:12.095Z",
   "totals": {
     "listings": {
-      "count": 3211497,
+      "count": 3212298,
       "atLeast": true
     },
     "free": {
-      "count": 341494,
+      "count": 341705,
       "atLeast": true
     },
     "cc0": {
-      "count": 50578,
+      "count": 50579,
       "atLeast": true
     },
     "directDownload": {
-      "count": 105397,
+      "count": 105404,
       "atLeast": true
     },
     "addedLast30Days": 141,
@@ -23,11 +23,11 @@
   },
   "byType": {
     "model": {
-      "count": 2923586,
+      "count": 2923591,
       "atLeast": true
     },
     "pack": {
-      "count": 169714
+      "count": 170507
     },
     "texture": {
       "count": 59743
@@ -41,11 +41,11 @@
       "atLeast": true
     },
     "other": {
-      "count": 9277,
+      "count": 9276,
       "atLeast": true
     },
     "sprite": {
-      "count": 16436
+      "count": 16440
     },
     "ui": {
       "count": 18
@@ -58,8 +58,8 @@
     }
   },
   "byLicense": {
-    "CC0": 50578,
-    "Other": 5897,
+    "CC0": 50579,
+    "Other": 5901,
     "Royalty Free": 5149,
     "CC0 (ShareTextures custom terms)": 2268,
     "CC-BY-4.0": 1342,
@@ -79,7 +79,7 @@
         "model": 2845176
       },
       "method": "CGTrader listing: totalCount for all and free models",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "itchio",
@@ -87,22 +87,22 @@
       "homepage": "https://itch.io/game-assets",
       "pricing": "freemium",
       "supportsDownload": false,
-      "total": 169640,
-      "free": 71645,
+      "total": 170433,
+      "free": 71849,
       "byType": {
-        "pack": 169640
+        "pack": 170433
       },
       "categories": {
-        "3D": 28675,
-        "2D": 62098,
-        "Textures": 3994,
-        "UI / GUI": 6196,
-        "Audio": 5453,
-        "Fonts": 2641
+        "3D": 28882,
+        "2D": 62364,
+        "Textures": 4009,
+        "UI / GUI": 6226,
+        "Audio": 5471,
+        "Fonts": 2646
       },
       "unit": "packs",
       "method": "itch.io game-assets browse pages: result counts",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "texturescom",
@@ -131,7 +131,7 @@
         "Windows": 2156
       },
       "method": "Category tree: photo sets per top-level category",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "blenderkit",
@@ -139,14 +139,14 @@
       "homepage": "https://www.blendkit.com",
       "pricing": "freemium",
       "supportsDownload": true,
-      "total": 44306,
+      "total": 44305,
       "atLeast": true,
-      "free": 28219,
+      "free": 28217,
       "byType": {
         "model": 15288,
         "material": 10000,
         "hdri": 10000,
-        "other": 9018
+        "other": 9017
       },
       "categories": {
         "model": 10000,
@@ -155,11 +155,11 @@
         "material": 10000,
         "hdr": 10000,
         "brush": 7308,
-        "nodegroup": 378,
+        "nodegroup": 377,
         "addon": 1332
       },
       "method": "BlenderKit search API: count per asset type, free and all (capped at 10,000 each)",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "opengameart",
@@ -167,15 +167,15 @@
       "homepage": "https://opengameart.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 23531,
-      "free": 23531,
+      "total": 23535,
+      "free": 23535,
       "byType": {
         "model": 4962,
         "texture": 2261,
-        "sprite": 16308
+        "sprite": 16312
       },
       "method": "Result counts of the 3D Art, Texture and 2D Art listings (\"Displaying 1 - 24 of N\")",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "threedassets",
@@ -204,7 +204,7 @@
         "Effects & Primitives": 112
       },
       "method": "3DAssets.dev API: total and per-category counts (/api/v1/assets)",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "wikimediacommons",
@@ -212,18 +212,18 @@
       "homepage": "https://commons.wikimedia.org",
       "pricing": "free",
       "supportsDownload": true,
-      "total": 11904,
+      "total": 11909,
       "atLeast": true,
-      "free": 11904,
+      "free": 11909,
       "byType": {
-        "model": 11904
+        "model": 11909
       },
       "byLicense": {
-        "CC0": 6007,
-        "Other": 5897
+        "CC0": 6008,
+        "Other": 5901
       },
       "method": "MediaWiki search API: total hits for filetype:3d, and for filetype:3d license:cc0",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "sketchfab",
@@ -239,7 +239,7 @@
         "model": 8024
       },
       "method": "Sketchfab Data API: CC0 model search probed past 8,000 hits (the API reports no total), so a lower bound",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "polyfork",
@@ -265,7 +265,7 @@
         "hand": 2
       },
       "method": "Polyfork API: total, free and per-class counts (/api/assets)",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "gazebofuel",
@@ -279,7 +279,7 @@
         "model": 3507
       },
       "method": "Gazebo Fuel API: X-Total-Count of /1.0/models (all models are free; licence is per model)",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "grab3d",
@@ -309,7 +309,7 @@
       },
       "addedLast30Days": 119,
       "method": "Every listing in the source's catalogue",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "ambientcg",
@@ -344,11 +344,11 @@
           "label": "Most downloaded this month",
           "title": "Fabric 087",
           "url": "https://ambientcg.com/a/Fabric087",
-          "value": 11077
+          "value": 11782
         }
       ],
       "method": "ambientCG API v3: totalResults per asset type",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "polyhaven",
@@ -379,29 +379,29 @@
         "medium contrast": 281
       },
       "addedLast30Days": 10,
-      "downloads": 127122539,
+      "downloads": 127175855,
       "highlights": [
         {
           "label": "Most downloaded HDRI",
           "title": "Kloofendal 48d Partly Cloudy (Pure Sky)",
           "url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
-          "value": 903447
+          "value": 903881
         },
         {
           "label": "Most downloaded texture",
           "title": "Plywood",
           "url": "https://polyhaven.com/a/plywood",
-          "value": 735285
+          "value": 735374
         },
         {
           "label": "Most downloaded model",
           "title": "Grass Medium 01",
           "url": "https://polyhaven.com/a/grass_medium_01",
-          "value": 258703
+          "value": 259061
         }
       ],
       "method": "Poly Haven API: every asset (/assets)",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "sharetextures",
@@ -429,11 +429,11 @@
           "label": "Most downloaded",
           "title": "Velvet 2",
           "url": "https://www.sharetextures.com/textures/fabric/velvet_2",
-          "value": 24027
+          "value": 24031
         }
       ],
       "method": "ShareTextures API: totalCount per item type",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "threedtexel",
@@ -469,7 +469,7 @@
         "Concrete": 24
       },
       "method": "3DTexel public API: /types counts of the free library (AI community assets excluded)",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "threedtextures",
@@ -485,7 +485,7 @@
       },
       "addedLast30Days": 0,
       "method": "WordPress REST API: X-WP-Total of material posts (excluding showcase posts)",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "scenario",
@@ -538,7 +538,7 @@
         "Freebies": 214
       },
       "method": "WooCommerce Store API: X-WP-Total per shop category",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "lazytextures",
@@ -571,7 +571,7 @@
         "WaterDrops": 14
       },
       "method": "LazyTextures API /total-assets (library totals by type and category)",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "texturecan",
@@ -587,7 +587,7 @@
         "model": 8
       },
       "method": "Listing pages: full pages × 20 + the last page, plus the models page",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "freestylized",
@@ -605,7 +605,7 @@
         "pack": 21
       },
       "method": "WordPress REST API: X-WP-Total of the 3d_models, material, skybox and asset_pack post types",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "cgbookcase",
@@ -636,7 +636,7 @@
       },
       "addedLast30Days": 0,
       "method": "Every listing in the source's catalogue",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "hdrihub",
@@ -700,7 +700,7 @@
       },
       "unit": "packs",
       "method": "Every listing in the source's catalogue",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     },
     {
       "id": "quaternius",
@@ -715,7 +715,7 @@
       },
       "unit": "packs",
       "method": "Every listing in the source's catalogue",
-      "countedAt": "2026-12-05T13:43:17.941Z"
+      "countedAt": "2026-12-06T13:55:12.095Z"
     }
   ],
   "linked": [
