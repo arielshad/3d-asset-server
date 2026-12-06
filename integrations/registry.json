@@ -1052,6 +1052,19 @@
       "homepage": "https://www.rijksmuseum.nl/en/data/overview",
       "reason": "collection API needs an API key and only a few 3D models were released, via Adobe Stock rather than the API",
       "checkedAt": "2026-12-05"
+    },
+    {
+      "name": "Mint free 3D models",
+      "homepage": "https://mint.gg/free-3d-models",
+      "reason": "mostly AI-generated (Mint Modeler text-to-3D) plus re-hosted Kenney and Poly Haven assets we already search",
+      "checkedAt": "2026-12-06",
+      "recheckAfter": "2027-03-06"
+    },
+    {
+      "name": "FreeGameSprites",
+      "homepage": "https://freegamesprites.com",
+      "reason": "returns 403 to automated requests (bot wall), so search is not possible",
+      "checkedAt": "2026-12-06"
     }
   ]
 }
