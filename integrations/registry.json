@@ -1065,6 +1065,12 @@
       "homepage": "https://freegamesprites.com",
       "reason": "returns 403 to automated requests (bot wall), so search is not possible",
       "checkedAt": "2026-12-06"
+    },
+    {
+      "name": "HDR Vault (RenderMan library)",
+      "homepage": "https://renderman.pixar.com/hdr-vault-library",
+      "checkedAt": "2026-12-07",
+      "reason": "only five zip sets of HDRIs from 2018, no searchable catalogue or API; original hdrvault.com no longer resolves"
     }
   ]
 }
