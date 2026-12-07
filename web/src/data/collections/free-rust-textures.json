@@ -19,7 +19,7 @@
       "Corrugated Iron"
     ]
   },
-  "updatedAt": "2026-12-05T13:45:24.008Z",
+  "updatedAt": "2026-12-07T16:16:05.717Z",
   "assets": [
     {
       "id": "polyhaven:green_metal_rust",
@@ -452,27 +452,6 @@
       "maxResolution": "4k"
     },
     {
-      "id": "ambientcg:Rust006",
-      "provider": "ambientcg",
-      "title": "Rust 006",
-      "type": "material",
-      "url": "https://ambientcg.com/a/Rust006",
-      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Rust006.jpg",
-      "downloadable": true,
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "jpg",
-        "png"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "polyhaven:rusty_metal_04",
       "provider": "polyhaven",
       "title": "Rusty Metal 04",
@@ -679,6 +658,26 @@
       "downloadable": false,
       "author": "JKXT",
       "free": true
+    },
+    {
+      "id": "lazytextures:materials:Metal_Rust01",
+      "provider": "lazytextures",
+      "title": "Metal Rust01",
+      "type": "material",
+      "url": "https://www.lazytextures.com/Asset?path=%2FAssets%2FMaterials%2FMetal%2FMetal_Rust01&name=Metal_Rust01",
+      "thumbnailUrl": "https://lazytextures.net:3000/Assets/Materials/Metal/Metal_Rust01/Preview.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "png",
+        "zip"
+      ]
     }
   ]
 }

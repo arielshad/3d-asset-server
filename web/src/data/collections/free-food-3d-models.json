@@ -11,7 +11,7 @@
       "delivery bag"
     ]
   },
-  "updatedAt": "2026-11-30T16:10:14.995Z",
+  "updatedAt": "2026-12-07T16:14:42.057Z",
   "assets": [
     {
       "id": "polyhaven:food_apple_01",
@@ -522,22 +522,6 @@
       "polyCount": 4712
     },
     {
-      "id": "sharetextures:carrot-1",
-      "provider": "sharetextures",
-      "title": "Carrot 1",
-      "type": "model",
-      "url": "https://www.sharetextures.com/models/food/carrot-1",
-      "thumbnailUrl": "https://images.sharetextures.com/u/ced3dd99-85a1-4f12-89b0-396c41d1990d.webp",
-      "downloadable": false,
-      "license": {
-        "name": "CC0 (ShareTextures custom terms)",
-        "url": "https://www.sharetextures.com/p/license",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
-    },
-    {
       "id": "polyfork:bear-proof-food-locker-9144bb",
       "provider": "polyfork",
       "title": "Bear-Proof Food Locker",
@@ -712,6 +696,29 @@
       "formats": [
         "stl"
       ]
+    },
+    {
+      "id": "sketchfab:81983aad41fe4981b06dd2f26d98213c",
+      "provider": "sketchfab",
+      "title": "Gui (Chinese food vessel)",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-81983aad41fe4981b06dd2f26d98213c",
+      "thumbnailUrl": "https://media.sketchfab.com/models/81983aad41fe4981b06dd2f26d98213c/thumbnails/55f69ec0051d44dc9d2de16056c4f231/2e18bfc75dad4e49a464f2f592070288.jpeg",
+      "downloadable": false,
+      "author": "Minneapolis Institute of Art",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 63936
     }
   ]
 }

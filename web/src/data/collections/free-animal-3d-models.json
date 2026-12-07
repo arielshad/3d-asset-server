@@ -29,7 +29,7 @@
       "Elf toymaker"
     ]
   },
-  "updatedAt": "2026-12-05T13:43:34.190Z",
+  "updatedAt": "2026-12-07T16:13:32.121Z",
   "assets": [
     {
       "id": "opengameart:lowpoly-animated-farm-animal-pack",
@@ -286,17 +286,6 @@
         "png"
       ],
       "rigged": true
-    },
-    {
-      "id": "itchio:hopeful-eye-studio/voxel-animal-art-bundle-glb-fbx",
-      "provider": "itchio",
-      "title": "Voxel Animal Art Bundle (GLB + FBX)",
-      "type": "model",
-      "url": "https://hopeful-eye-studio.itch.io/voxel-animal-art-bundle-glb-fbx",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzI1MTA3OTE3LnBuZw==/315x250%23c/oQ3LcS.png",
-      "downloadable": false,
-      "author": "Hopeful_Eye_Studio",
-      "free": true
     },
     {
       "id": "sharetextures:cat-1",
@@ -635,6 +624,30 @@
         "obj"
       ],
       "polyCount": 4996,
+      "rigged": true
+    },
+    {
+      "id": "polyfork:desert-scorpion-base",
+      "provider": "polyfork",
+      "title": "Desert scorpion",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/desert-scorpion-base",
+      "thumbnailUrl": "https://polyfork.dev/files/desert-scorpion-base/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 2988,
       "rigged": true
     }
   ]
