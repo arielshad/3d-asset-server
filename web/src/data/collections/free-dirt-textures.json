@@ -1,0 +1,661 @@
+{
+  "slug": "free-dirt-textures",
+  "search": {
+    "q": "dirt",
+    "types": [
+      "material",
+      "texture"
+    ],
+    "free": true,
+    "exclude": [
+      "Wood Planks",
+      "Wood Plank",
+      "Decal",
+      "Tread Plate",
+      "Surface Imperfection",
+      "Dirt Dust",
+      "isometric",
+      "Wall, grass, rock",
+      "DeadFloor"
+    ]
+  },
+  "updatedAt": "2026-12-07T20:02:02.653Z",
+  "assets": [
+    {
+      "id": "blenderkit:30392eeb-2126-46ea-8193-1bfc589d98d0",
+      "provider": "blenderkit",
+      "title": "Grass Dirt Clovers (Cycles)",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/30392eeb-2126-46ea-8193-1bfc589d98d0/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/c98b5e4428be46708b1ea3e9cbe18122/files/thumbnail_14484e34-cade-45d9-a4a0-e08ba138b34f.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "z1",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "cgbookcase:ground-dirt-03",
+      "provider": "cgbookcase",
+      "title": "Ground Dirt 03",
+      "type": "material",
+      "url": "https://www.cgbookcase.com/textures/ground-dirt-03",
+      "thumbnailUrl": "https://cdn.cgbookcase.cloud/file/cgbookcase/textures/renders/bg_white/480w/Ground_dirt_03_default.jpg",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "polyhaven:dirt_floor",
+      "provider": "polyhaven",
+      "title": "Dirt Floor",
+      "type": "material",
+      "url": "https://polyhaven.com/a/dirt_floor",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/dirt_floor.png?width=512&height=512",
+      "downloadable": true,
+      "author": "eye-candy.xyz",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png",
+        "exr",
+        "blend",
+        "gltf"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:7d2d25a9-6947-497f-acb9-8a0dc006cb14",
+      "provider": "blenderkit",
+      "title": "Dirt Ground Material",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/7d2d25a9-6947-497f-acb9-8a0dc006cb14/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/48ef0a06897c427cb369bc9b5d97018e/files/thumbnail_dc38dff6-d6e8-48bc-aee7-7f8ae21d6dde.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Matheus Godoi",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "opengameart:simple-seamless-tiles-of-dirt-and-sand",
+      "provider": "opengameart",
+      "title": "Simple Seamless tiles of dirt and sand.",
+      "type": "texture",
+      "url": "https://opengameart.org/content/simple-seamless-tiles-of-dirt-and-sand",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/Dirt%201%20.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "itchio:tempisq/dirt-vol1",
+      "provider": "itchio",
+      "title": "Dirt Grounds Vol.1",
+      "type": "texture",
+      "url": "https://tempisq.itch.io/dirt-vol1",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzI4OTI3ODgzLnBuZw==/315x250%23c/em1yMu.png",
+      "downloadable": false,
+      "author": "tempisq",
+      "free": true
+    },
+    {
+      "id": "cgbookcase:dirt-03",
+      "provider": "cgbookcase",
+      "title": "Dirt 03",
+      "type": "material",
+      "url": "https://www.cgbookcase.com/textures/dirt-03",
+      "thumbnailUrl": "https://cdn.cgbookcase.cloud/file/cgbookcase/textures/renders/bg_white/480w/Dirt_03_default.jpg",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "sharetextures:dirt_3",
+      "provider": "sharetextures",
+      "title": "Ground Dirt 3",
+      "type": "material",
+      "url": "https://www.sharetextures.com/textures/ground/dirt_3",
+      "thumbnailUrl": "https://images.sharetextures.com/u/dirt_3_mat-min.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0 (ShareTextures custom terms)",
+        "url": "https://www.sharetextures.com/p/license",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "polyhaven:red_dirt_mud_01",
+      "provider": "polyhaven",
+      "title": "Red Dirt Mud 01",
+      "type": "material",
+      "url": "https://polyhaven.com/a/red_dirt_mud_01",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/red_dirt_mud_01.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Rob Tuytel",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png",
+        "exr",
+        "blend",
+        "gltf"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:c2fdb05d-d991-450f-8b6b-7f4338be4c68",
+      "provider": "blenderkit",
+      "title": "Stylized Dirt",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/c2fdb05d-d991-450f-8b6b-7f4338be4c68/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/62af0d7a41d54b8db70c6d2983d38d27/files/thumbnail_f9785907-789f-4c7f-ab2f-1577a1359f05.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Julio Sillet",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "ambientcg:Ground111",
+      "provider": "ambientcg",
+      "title": "Ground 111",
+      "type": "material",
+      "url": "https://ambientcg.com/a/Ground111",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Ground111.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "opengameart:dirt",
+      "provider": "opengameart",
+      "title": "Dirt",
+      "type": "texture",
+      "url": "https://opengameart.org/content/dirt",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/Dirt.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "threedtextures:ground-dirt-009",
+      "provider": "threedtextures",
+      "title": "Ground Dirt 009",
+      "type": "material",
+      "url": "https://3dtextures.me/2022/02/07/ground-dirt-009/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2022/02/Material_2030.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "sharetextures:dirt_5",
+      "provider": "sharetextures",
+      "title": "Dirt 5",
+      "type": "material",
+      "url": "https://www.sharetextures.com/textures/surfaceimperfection/dirt_5",
+      "thumbnailUrl": "https://images.sharetextures.com/u/dirt_5-min.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0 (ShareTextures custom terms)",
+        "url": "https://www.sharetextures.com/p/license",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "freestylized:material:floor_tiles_16",
+      "provider": "freestylized",
+      "title": "Floor Tiles 16",
+      "type": "material",
+      "url": "https://freestylized.com/material/floor_tiles_16/",
+      "thumbnailUrl": "https://freestylized.com/wp-content/uploads/2025/09/floor_tiles_16_preview_hex151515_thumbnail.webp",
+      "downloadable": false,
+      "license": {
+        "name": "FreeStylized Royalty Free (custom CC0)",
+        "url": "https://freestylized.com/disclaimer/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "polyhaven:dirt_aerial_02",
+      "provider": "polyhaven",
+      "title": "Dirt Aerial 02",
+      "type": "material",
+      "url": "https://polyhaven.com/a/dirt_aerial_02",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/dirt_aerial_02.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Rob Tuytel",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png",
+        "exr",
+        "blend",
+        "gltf"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:4ec932e0-3255-4c00-80d5-12e572fb20e3",
+      "provider": "blenderkit",
+      "title": "Stylized Grass And Dirt",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/4ec932e0-3255-4c00-80d5-12e572fb20e3/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/2cd12f0e5f22446286c3e18fbc9ca5f6/files/thumbnail_1998dd4b-0481-404a-8fa9-f97d2f12041d.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Julio Sillet",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "threedtexel:dirt-grass-pebble",
+      "provider": "threedtexel",
+      "title": "Dirt Grass Pebble – PBR Material",
+      "type": "material",
+      "url": "https://3dtexel.com/product/dirt-grass-pebble/",
+      "thumbnailUrl": "https://3dtexel.com/wp-content/uploads/2025/02/freepik-202502232248194XMm-768x768.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "itchio:juliovii/ftpgrass-dirt",
+      "provider": "itchio",
+      "title": "Stylized Grass & Dirt",
+      "type": "texture",
+      "url": "https://juliovii.itch.io/ftpgrass-dirt",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzI2MDE2MjEyLmpwZw==/315x250%23c/AeGYrd.jpg",
+      "downloadable": false,
+      "author": "JulioVII",
+      "free": true
+    },
+    {
+      "id": "opengameart:dirt-002",
+      "provider": "opengameart",
+      "title": "Dirt 002",
+      "type": "texture",
+      "url": "https://opengameart.org/content/dirt-002",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/dirt4.png.preview.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "ambientcg:Ground110",
+      "provider": "ambientcg",
+      "title": "Ground 110",
+      "type": "material",
+      "url": "https://ambientcg.com/a/Ground110",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Ground110.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "sharetextures:dirt-4",
+      "provider": "sharetextures",
+      "title": "Ground Dirt 4",
+      "type": "material",
+      "url": "https://www.sharetextures.com/textures/ground/dirt-4",
+      "thumbnailUrl": "https://images.sharetextures.com/u/dirt_4-min.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0 (ShareTextures custom terms)",
+        "url": "https://www.sharetextures.com/p/license",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "cgbookcase:ground-dirt-01",
+      "provider": "cgbookcase",
+      "title": "Ground dirt 01",
+      "type": "material",
+      "url": "https://www.cgbookcase.com/textures/ground-dirt-01",
+      "thumbnailUrl": "https://cdn.cgbookcase.cloud/file/cgbookcase/textures/renders/bg_white/480w/Ground_dirt_01_default.jpg",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "threedtexel:dirt-mossy-grass-ground",
+      "provider": "threedtexel",
+      "title": "Mossy Dirt Ground – PBR Material",
+      "type": "material",
+      "url": "https://3dtexel.com/product/dirt-mossy-grass-ground/",
+      "thumbnailUrl": "https://3dtexel.com/wp-content/uploads/2025/02/freepik-20250223224125oJJZ-768x768.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "polyhaven:dirt",
+      "provider": "polyhaven",
+      "title": "Dirt",
+      "type": "material",
+      "url": "https://polyhaven.com/a/dirt",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/dirt.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Charlotte Baglioni",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png",
+        "exr",
+        "blend",
+        "gltf"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:170d6ae2-7222-4917-ad18-4ef077621da7",
+      "provider": "blenderkit",
+      "title": "Dirt and Rock Ground Path",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/170d6ae2-7222-4917-ad18-4ef077621da7/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/35257bcf208f4861a42789eb1e1ba36c/files/thumbnail_7d4a956f-367c-414b-8195-b59928697f9a.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "EB Adventure Photoscans",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "itchio:juliovii/ftp-dirt-ground",
+      "provider": "itchio",
+      "title": "Texture Pack: Dirt Ground 01",
+      "type": "texture",
+      "url": "https://juliovii.itch.io/ftp-dirt-ground",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzI0NTM3MzcwLmpwZw==/315x250%23c/UEbBCj.jpg",
+      "downloadable": false,
+      "author": "JulioVII",
+      "free": true
+    },
+    {
+      "id": "opengameart:mud-dirt",
+      "provider": "opengameart",
+      "title": "Mud / Dirt",
+      "type": "texture",
+      "url": "https://opengameart.org/content/mud-dirt",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/dirt1_brown_qubodup_Lamoot_ccby3.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "freestylized:material:old_road_01",
+      "provider": "freestylized",
+      "title": "Old Road 01",
+      "type": "material",
+      "url": "https://freestylized.com/material/old_road_01/",
+      "thumbnailUrl": "https://freestylized.com/wp-content/uploads/2023/09/old_road_01_preview_hex151515.png",
+      "downloadable": false,
+      "license": {
+        "name": "FreeStylized Royalty Free (custom CC0)",
+        "url": "https://freestylized.com/disclaimer/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "threedtextures:dirt-006",
+      "provider": "threedtextures",
+      "title": "Dirt 006",
+      "type": "material",
+      "url": "https://3dtextures.me/2020/04/27/dirt-006/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2020/04/Material_1527.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "ambientcg:Ground109",
+      "provider": "ambientcg",
+      "title": "Ground 109",
+      "type": "material",
+      "url": "https://ambientcg.com/a/Ground109",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Ground109.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "cgbookcase:dirt-02",
+      "provider": "cgbookcase",
+      "title": "Dirt 02",
+      "type": "material",
+      "url": "https://www.cgbookcase.com/textures/dirt-02",
+      "thumbnailUrl": "https://cdn.cgbookcase.cloud/file/cgbookcase/textures/renders/bg_white/480w/Dirt_02_default.jpg",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "2k"
+    },
+    {
+      "id": "sharetextures:dirt_4",
+      "provider": "sharetextures",
+      "title": "Dirt 4",
+      "type": "material",
+      "url": "https://www.sharetextures.com/textures/surfaceimperfection/dirt_4",
+      "thumbnailUrl": "https://images.sharetextures.com/u/dirt_4-min.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0 (ShareTextures custom terms)",
+        "url": "https://www.sharetextures.com/p/license",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "threedtexel:6407",
+      "provider": "threedtexel",
+      "title": "Dirt Rocky Ground – PBR Material",
+      "type": "material",
+      "url": "https://3dtexel.com/product/6407/",
+      "thumbnailUrl": "https://3dtexel.com/wp-content/uploads/2025/02/freepik-20250223165526wEID-768x768.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "polyhaven:dirt_aerial_03",
+      "provider": "polyhaven",
+      "title": "Dirt Aerial 03",
+      "type": "material",
+      "url": "https://polyhaven.com/a/dirt_aerial_03",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/dirt_aerial_03.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Rob Tuytel",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png",
+        "exr",
+        "blend",
+        "gltf"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:50a60c64-b940-41b4-b3e0-d8a6ac19746e",
+      "provider": "blenderkit",
+      "title": "Grass Lawn Dirt",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/50a60c64-b940-41b4-b3e0-d8a6ac19746e/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/2b758d386a294e0c9d76889bd2344408/files/thumbnail_7ede23c0-1ee9-4cfd-88b2-33ebdf2c34d5.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "James Middleton",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
+    }
+  ]
+}
