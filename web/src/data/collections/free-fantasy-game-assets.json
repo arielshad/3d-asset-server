@@ -1,0 +1,645 @@
+{
+  "slug": "free-fantasy-game-assets",
+  "search": {
+    "q": "fantasy",
+    "types": [
+      "model",
+      "pack",
+      "sprite"
+    ],
+    "free": true,
+    "exclude": [
+      "Final Fantasy",
+      "Cartographers",
+      "Costume Bracer",
+      "Subscription",
+      "3D Card Kit",
+      "Goblet"
+    ]
+  },
+  "updatedAt": "2026-12-07T20:02:09.935Z",
+  "assets": [
+    {
+      "id": "blenderkit:a240882c-82a1-4466-a1e2-d108244a6cfe",
+      "provider": "blenderkit",
+      "title": "Tree Trunk Fantasy Gate",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/a240882c-82a1-4466-a1e2-d108244a6cfe/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/db53ab9be5f747a690c6b502ab0d9292/files/thumbnail_e02cd310-bc3d-4979-8fc5-09e60761ce4f.png.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Bipro Fx",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 1397870
+    },
+    {
+      "id": "kenney:fantasy-town-kit",
+      "provider": "kenney",
+      "title": "Fantasy Town Kit",
+      "type": "model",
+      "url": "https://kenney.nl/assets/fantasy-town-kit",
+      "thumbnailUrl": "https://kenney.nl/media/pages/assets/fantasy-town-kit/c13eafebab-1754222363/sample-400x.png",
+      "downloadable": true,
+      "author": "Kenney",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "grab3d:fantasy-mushroom-house",
+      "provider": "grab3d",
+      "title": "Fantasy Mushroom House",
+      "type": "model",
+      "url": "https://grab3d.com/models/buildings/fantasy-mushroom-house/",
+      "thumbnailUrl": "https://grab3d.com/m/fantasy-mushroom-house/fantasy-mushroom-house-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "opengameart:fantasy-tiles",
+      "provider": "opengameart",
+      "title": "Fantasy Tiles",
+      "type": "sprite",
+      "url": "https://opengameart.org/content/fantasy-tiles",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/fantasy_tiles_preview.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "sketchfab:12900c4afde64b92adb0f9138f2b9f57",
+      "provider": "sketchfab",
+      "title": "Runic Fantasy Sword",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-12900c4afde64b92adb0f9138f2b9f57",
+      "thumbnailUrl": "https://media.sketchfab.com/models/12900c4afde64b92adb0f9138f2b9f57/thumbnails/087810e78cb0478c86a96fff11182373/824a317dd0f1432ab533bc89c88876c5.jpeg",
+      "downloadable": false,
+      "author": "Stuffin3D.com",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 29998
+    },
+    {
+      "id": "quaternius:charactersfantasyraces",
+      "provider": "quaternius",
+      "title": "Characters - Fantasy Races",
+      "type": "model",
+      "url": "https://quaternius.com/packs/charactersfantasyraces.html",
+      "thumbnailUrl": "https://quaternius.com/assets/images/thumbnails/charactersfantasyraces.jpg",
+      "downloadable": false,
+      "author": "Quaternius",
+      "free": true,
+      "rigged": true
+    },
+    {
+      "id": "itchio:kaylousberg/fantasy-weapons-bits",
+      "provider": "itchio",
+      "title": "KayKit : Fantasy Weapons Bits",
+      "type": "model",
+      "url": "https://kaylousberg.itch.io/fantasy-weapons-bits",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzMzMzA2NzYzLnBuZw==/315x250%23c/Uf7Plv.png",
+      "downloadable": false,
+      "author": "Kay Lousberg",
+      "free": true
+    },
+    {
+      "id": "blenderkit:f3ea3f8b-6e87-4421-b4a3-a0ed42a75eb3",
+      "provider": "blenderkit",
+      "title": "Fantasy Dagger",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/f3ea3f8b-6e87-4421-b4a3-a0ed42a75eb3/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/032ebe40c8d745f5bb2d5082a95cc430/files/thumbnail_f970a9c7-3e8c-4910-91c7-fa5aff6a67ef.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Garshasp khedri",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 2152
+    },
+    {
+      "id": "cgtrader:free-dark-fantasy-gothic-environment-kitbash",
+      "provider": "cgtrader",
+      "title": "FREE Dark Fantasy Gothic Environment Kitbash",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/exterior/historic-exterior/free-dark-fantasy-gothic-environment-kitbash",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/caylakno9e011p4cprpvp4wswm15/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/Title_01.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "uasset"
+      ]
+    },
+    {
+      "id": "kenney:retro-fantasy-kit",
+      "provider": "kenney",
+      "title": "Retro Fantasy Kit",
+      "type": "model",
+      "url": "https://kenney.nl/assets/retro-fantasy-kit",
+      "thumbnailUrl": "https://kenney.nl/media/pages/assets/retro-fantasy-kit/624944f6df-1739977943/sample-400x.png",
+      "downloadable": true,
+      "author": "Kenney",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "grab3d:fantasy-sword",
+      "provider": "grab3d",
+      "title": "Fantasy Sword",
+      "type": "model",
+      "url": "https://grab3d.com/models/weapons/fantasy-sword/",
+      "thumbnailUrl": "https://grab3d.com/m/fantasy-sword/fantasy-sword-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "opengameart:fantasy-icon-pack-by-ravenmore-0",
+      "provider": "opengameart",
+      "title": "Fantasy Icon Pack by Ravenmore",
+      "type": "ui",
+      "url": "https://opengameart.org/content/fantasy-icon-pack-by-ravenmore-0",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/preview2_13.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "quaternius:modularcharacteroutfitsfantasy",
+      "provider": "quaternius",
+      "title": "Modular Character Outfits - Fantasy",
+      "type": "model",
+      "url": "https://quaternius.com/packs/modularcharacteroutfitsfantasy.html",
+      "thumbnailUrl": "https://quaternius.com/assets/images/thumbnails/modularcharacteroutfitsfantasy.jpg",
+      "downloadable": false,
+      "author": "Quaternius",
+      "free": true,
+      "rigged": true
+    },
+    {
+      "id": "itchio:ozzbit-games/fantasy-character",
+      "provider": "itchio",
+      "title": "Fantasy Character Animation Action Platformer",
+      "type": "model",
+      "url": "https://ozzbit-games.itch.io/fantasy-character",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzIyNjAwNjY1LmdpZg==/315x250%23c/TAjLp2.gif",
+      "downloadable": false,
+      "author": "Ozzbit Games",
+      "free": true,
+      "animated": true
+    },
+    {
+      "id": "blenderkit:ffa00f70-8e2f-43e7-bf01-2cedd0fe35d9",
+      "provider": "blenderkit",
+      "title": "Fantasy hall with clouds",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/ffa00f70-8e2f-43e7-bf01-2cedd0fe35d9/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/57963a41b7a24f6cb7e56b1e548a1ca8/files/thumbnail_b933ae7a-bc49-4143-aaad-4c0fdcbd3489.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "peeraphon viriyahirunpaiboon",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "polyCount": 1
+    },
+    {
+      "id": "polyhaven:ornate_medieval_mace",
+      "provider": "polyhaven",
+      "title": "Ornate Medieval Mace",
+      "type": "model",
+      "url": "https://polyhaven.com/a/ornate_medieval_mace",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/ornate_medieval_mace.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Ulan Cabanilla",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "gltf",
+        "blend",
+        "fbx",
+        "usd"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 14762
+    },
+    {
+      "id": "grab3d:fantasy-banner",
+      "provider": "grab3d",
+      "title": "Fantasy Banner",
+      "type": "model",
+      "url": "https://grab3d.com/models/props/fantasy-banner/",
+      "thumbnailUrl": "https://grab3d.com/m/fantasy-banner/fantasy-banner-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "opengameart:lpc-medieval-fantasy-character-sprites",
+      "provider": "opengameart",
+      "title": "[LPC] Medieval fantasy character sprites",
+      "type": "sprite",
+      "url": "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/oga_preview.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "quaternius:fantasypropsmegakit",
+      "provider": "quaternius",
+      "title": "Fantasy Props MegaKit",
+      "type": "model",
+      "url": "https://quaternius.com/packs/fantasypropsmegakit.html",
+      "thumbnailUrl": "https://quaternius.com/assets/images/thumbnails/fantasypropsmegakit.jpg",
+      "downloadable": false,
+      "author": "Quaternius",
+      "free": true
+    },
+    {
+      "id": "itchio:chroma-dave/fantasy-ranger-character",
+      "provider": "itchio",
+      "title": "Fantasy Ranger",
+      "type": "model",
+      "url": "https://chroma-dave.itch.io/fantasy-ranger-character",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzcyNDI2NTMucG5n/315x250%23c/FX8EQ%2B.png",
+      "downloadable": false,
+      "author": "Chroma Dave",
+      "free": true
+    },
+    {
+      "id": "threedassets:fantasy-mmo-city-and-townsfolk-walled-ma-f4ebc913-starter-scene",
+      "provider": "threedassets",
+      "title": "Walled Market Quarter (Fantasy MMO City And Townsfolk)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/fantasy-mmo-city-and-townsfolk-walled-ma-f4ebc913-starter-scene",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/32797/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 303094
+    },
+    {
+      "id": "blenderkit:225acf82-09fe-4c8d-a160-9512f1ca2b7a",
+      "provider": "blenderkit",
+      "title": "Fantasy fireplace",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/225acf82-09fe-4c8d-a160-9512f1ca2b7a/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/2a95417bbfb34bf4a84215ced98273f3/files/thumbnail_1487d8eb-19be-4890-b93c-7ad421896703.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Dovydas Alytas",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 15963
+    },
+    {
+      "id": "grab3d:fantasy-diamond",
+      "provider": "grab3d",
+      "title": "Fantasy Diamond",
+      "type": "model",
+      "url": "https://grab3d.com/models/props/fantasy-diamond/",
+      "thumbnailUrl": "https://grab3d.com/m/fantasy-diamond/fantasy-diamond-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "opengameart:fantasy-ui-elements-by-ravenmore",
+      "provider": "opengameart",
+      "title": "Fantasy UI Elements by Ravenmore",
+      "type": "ui",
+      "url": "https://opengameart.org/content/fantasy-ui-elements-by-ravenmore",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/ADOM-OGA-UI-Preview.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "polyhaven:ornate_war_hammer",
+      "provider": "polyhaven",
+      "title": "Ornate War Hammer",
+      "type": "model",
+      "url": "https://polyhaven.com/a/ornate_war_hammer",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/ornate_war_hammer.png?width=512&height=512",
+      "downloadable": true,
+      "author": "James Ray Cock, Ulan Cabanilla",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "gltf",
+        "blend",
+        "fbx",
+        "usd"
+      ],
+      "maxResolution": "8k",
+      "polyCount": 5192
+    },
+    {
+      "id": "cgtrader:gift-fantasy-magic-staff-arcanexus-free",
+      "provider": "cgtrader",
+      "title": "GIFT Fantasy Magic Staff Arcanexus - Free",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/character/fantasy-character/gift-fantasy-magic-staff-arcanexus-free",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/t2tcw7t5bclzobnx1t94k1u9yjpw/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/1.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "obj",
+        "gltf",
+        "fbx",
+        "uasset",
+        "unitypackage"
+      ]
+    },
+    {
+      "id": "itchio:szadiart/fantasylandswarrior",
+      "provider": "itchio",
+      "title": "Fantasy Lands Warrior",
+      "type": "pack",
+      "url": "https://szadiart.itch.io/fantasylandswarrior",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzEwNjYzNDM1LnBuZw==/315x250%23c/g4%2BxT6.png",
+      "downloadable": false,
+      "author": "Szadi art.",
+      "free": true
+    },
+    {
+      "id": "threedassets:fantasy-mmo-city-and-townsfolk-city-wolf-571ed42b",
+      "provider": "threedassets",
+      "title": "City Wolf (Fantasy MMO City And Townsfolk)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/fantasy-mmo-city-and-townsfolk-city-wolf-571ed42b",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/32796/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 2884,
+      "animated": true
+    },
+    {
+      "id": "blenderkit:f6405903-30c0-409a-af25-0bc999ccde6a",
+      "provider": "blenderkit",
+      "title": "Fantasy Mushroom",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/f6405903-30c0-409a-af25-0bc999ccde6a/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/6aaf4a6c2cf448ebbf037ca0e24b98a7/files/thumbnail_6cddb66f-dbd5-4aea-8924-45c82e4d6689.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Azuria Mukhammedova",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "2k",
+      "polyCount": 720
+    },
+    {
+      "id": "opengameart:3td-fantasy-ruins-pack",
+      "provider": "opengameart",
+      "title": "3TD Fantasy Ruins Pack",
+      "type": "other",
+      "url": "https://opengameart.org/content/3td-fantasy-ruins-pack",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/FANTASYRUINSASSETPACK.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "sketchfab:434a294a26e24f23a04642ad6059d17a",
+      "provider": "sketchfab",
+      "title": "Puits en pierre",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-434a294a26e24f23a04642ad6059d17a",
+      "thumbnailUrl": "https://media.sketchfab.com/models/434a294a26e24f23a04642ad6059d17a/thumbnails/21a144601f1d4f478986fb0d996aacf4/4d38fcd37b6e4929accab8bd66ee6775.jpeg",
+      "downloadable": false,
+      "author": "Stuffin3D.com",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 29273
+    },
+    {
+      "id": "cgtrader:the-wandering-merchant-free-stylized-fantasy-3d-props-pack",
+      "provider": "cgtrader",
+      "title": "The Wandering Merchant - Free Stylized Fantasy 3D Props Pack",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/furniture/furniture-set/the-wandering-merchant-free-stylized-fantasy-3d-props-pack",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/4dzv8qc7npfv5gydkhc9cauhk3zs/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/Wandering_Merchant_Refined_Foliage_Grade.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "fbx",
+        "gltf",
+        "png"
+      ]
+    },
+    {
+      "id": "quaternius:ultimatefantasyrts",
+      "provider": "quaternius",
+      "title": "Ultimate Fantasy RTS",
+      "type": "model",
+      "url": "https://quaternius.com/packs/ultimatefantasyrts.html",
+      "thumbnailUrl": "https://quaternius.com/assets/images/thumbnails/ultimatefantasyrts.jpg",
+      "downloadable": false,
+      "author": "Quaternius",
+      "free": true
+    },
+    {
+      "id": "itchio:electriclemon/old-town-citizens-rpg-series",
+      "provider": "itchio",
+      "title": "Fantasy RPG Characters: Old Town Citizens Free Pack 16x16",
+      "type": "model",
+      "url": "https://electriclemon.itch.io/old-town-citizens-rpg-series",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzg0MTU4ODkucG5n/315x250%23c/h6LMoA.png",
+      "downloadable": false,
+      "author": "Electric Lemon",
+      "free": true
+    },
+    {
+      "id": "threedassets:fantasy-bathhouse-and-thermal-sanctuary-fantasy-bathho-d52bf16e",
+      "provider": "threedassets",
+      "title": "Sanctuary Gate (Fantasy Bathhouse and Thermal Sanctuary)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/fantasy-bathhouse-and-thermal-sanctuary-fantasy-bathho-d52bf16e",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/29478/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 7740
+    },
+    {
+      "id": "blenderkit:939684a9-4a4e-4c82-859b-ec9d7c8de6db",
+      "provider": "blenderkit",
+      "title": "Fantasy frog Rigged",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/939684a9-4a4e-4c82-859b-ec9d7c8de6db/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/ea3c60efdf974b6aa25b9a1057b4163f/files/thumbnail_0ad60081-5d3b-48b4-ae91-86f9291d21f2.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Silent Wolf",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 13899,
+      "rigged": true
+    }
+  ]
+}
