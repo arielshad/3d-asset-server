@@ -29,7 +29,7 @@
       "Elf toymaker"
     ]
   },
-  "updatedAt": "2026-12-07T16:13:32.121Z",
+  "updatedAt": "2026-12-08T15:54:26.248Z",
   "assets": [
     {
       "id": "opengameart:lowpoly-animated-farm-animal-pack",
@@ -603,30 +603,6 @@
       "free": true
     },
     {
-      "id": "polyfork:studio-guard-base",
-      "provider": "polyfork",
-      "title": "Studio guard",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/studio-guard-base",
-      "thumbnailUrl": "https://polyfork.dev/files/studio-guard-base/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 4996,
-      "rigged": true
-    },
-    {
       "id": "polyfork:desert-scorpion-base",
       "provider": "polyfork",
       "title": "Desert scorpion",
@@ -648,6 +624,30 @@
         "obj"
       ],
       "polyCount": 2988,
+      "rigged": true
+    },
+    {
+      "id": "polyfork:leading-lady-base",
+      "provider": "polyfork",
+      "title": "Leading lady",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/leading-lady-base",
+      "thumbnailUrl": "https://polyfork.dev/files/leading-lady-base/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4908,
       "rigged": true
     }
   ]
