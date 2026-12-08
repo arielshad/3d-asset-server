@@ -1071,6 +1071,12 @@
       "homepage": "https://renderman.pixar.com/hdr-vault-library",
       "checkedAt": "2026-12-07",
       "reason": "only five zip sets of HDRIs from 2018, no searchable catalogue or API; original hdrvault.com no longer resolves"
+    },
+    {
+      "name": "Sweet Home 3D free models",
+      "homepage": "https://www.sweethome3d.com/free-3d-models/",
+      "checkedAt": "2026-12-08",
+      "reason": "single static page of about 1,600 legacy home-design furniture ZIPs with mixed licences (Free Art License, CC-BY) and no search, API or per-model pages"
     }
   ]
 }
