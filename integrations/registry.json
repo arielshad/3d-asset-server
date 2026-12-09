@@ -1077,6 +1077,18 @@
       "homepage": "https://www.sweethome3d.com/free-3d-models/",
       "checkedAt": "2026-12-08",
       "reason": "single static page of about 1,600 legacy home-design furniture ZIPs with mixed licences (Free Art License, CC-BY) and no search, API or per-model pages"
+    },
+    {
+      "name": "Free Stock Textures",
+      "homepage": "https://freestocktextures.com",
+      "checkedAt": "2026-12-09",
+      "reason": "terms of service explicitly prohibit crawling or scraping any part of the site, robots.txt disallows the download counter, and no API exists"
+    },
+    {
+      "name": "Dutch Skies 360",
+      "homepage": "https://www.dutchskies360.com",
+      "checkedAt": "2026-12-09",
+      "reason": "Shopify print store with a single limited-edition print product and no downloadable HDRI catalogue"
     }
   ]
 }
