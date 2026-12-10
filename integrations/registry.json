@@ -227,6 +227,12 @@
   ],
   "rejected": [
     {
+      "name": "LDraw Official Model Repository",
+      "homepage": "https://library.ldraw.org/omr",
+      "checkedAt": "2026-12-10",
+      "reason": "search is Livewire-only (a ?search= query returns the unfiltered page); LEGO .ldr/.mpd models, CC BY, and a niche format"
+    },
+    {
       "name": "CC0 Materials",
       "homepage": "https://cc0materials.com",
       "checkedAt": "2026-11-28",
