@@ -21,7 +21,7 @@
       "lego"
     ]
   },
-  "updatedAt": "2026-12-05T13:44:02.312Z",
+  "updatedAt": "2026-12-10T20:10:29.795Z",
   "assets": [
     {
       "id": "polyhaven:covered_car",
@@ -238,17 +238,6 @@
       ],
       "maxResolution": "4k",
       "polyCount": 69531
-    },
-    {
-      "id": "itchio:coynese/drill-car-3d-model",
-      "provider": "itchio",
-      "title": "Drill Car 3D model",
-      "type": "model",
-      "url": "https://coynese.itch.io/drill-car-3d-model",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzg1MTUzNDkucG5n/315x250%23c/3MAC81.png",
-      "downloadable": false,
-      "author": "Coynese",
-      "free": true
     },
     {
       "id": "threedassets:stock-car-oval-speedway-stock-car-damaged-6a429ea6",
@@ -658,6 +647,30 @@
         "obj"
       ],
       "polyCount": 2762,
+      "rigged": true
+    },
+    {
+      "id": "polyfork:camera-insert-car-66196e",
+      "provider": "polyfork",
+      "title": "Camera Insert Car",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/camera-insert-car-66196e",
+      "thumbnailUrl": "https://polyfork.dev/files/camera-insert-car-66196e/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4030,
       "rigged": true
     }
   ]

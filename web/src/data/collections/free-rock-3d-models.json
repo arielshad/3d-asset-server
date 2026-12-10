@@ -15,7 +15,7 @@
       "preview for"
     ]
   },
-  "updatedAt": "2026-11-25T14:57:33.934Z",
+  "updatedAt": "2026-12-10T20:12:15.054Z",
   "assets": [
     {
       "id": "polyhaven:rock_moss_set_02",
@@ -488,29 +488,6 @@
       "polyCount": 2056223
     },
     {
-      "id": "polyfork:small-rock-db33a7",
-      "provider": "polyfork",
-      "title": "Small Rock",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/small-rock-db33a7",
-      "thumbnailUrl": "https://polyfork.dev/files/small-rock-db33a7/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 202
-    },
-    {
       "id": "sharetextures:rock_4",
       "provider": "sharetextures",
       "title": "Rock 4",
@@ -731,6 +708,27 @@
         "blend",
         "usdz",
         "obj"
+      ]
+    },
+    {
+      "id": "scenario:scenario_asset_Fjq4SnzZnTQ8sg22jANRvu6D",
+      "provider": "scenario",
+      "title": "A cartoonish pirate-themed lighthouse called \"Lantern Rock\" on a tiny…",
+      "type": "model",
+      "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/tree/main/assets/scenario_asset_Fjq4SnzZnTQ8sg22jANRvu6D",
+      "thumbnailUrl": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_Fjq4SnzZnTQ8sg22jANRvu6D/preview.jpg",
+      "downloadable": true,
+      "author": "Scenario",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "blend"
       ]
     }
   ]

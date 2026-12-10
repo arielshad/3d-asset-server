@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-05T13:45:04.669Z",
+  "updatedAt": "2026-12-10T20:12:04.420Z",
   "assets": [
     {
       "id": "polyhaven:potted_plant_02",
@@ -455,31 +455,6 @@
       "polyCount": 1606633
     },
     {
-      "id": "polyhaven:tree_small_02",
-      "provider": "polyhaven",
-      "title": "Tree Small 02",
-      "type": "model",
-      "url": "https://polyhaven.com/a/tree_small_02",
-      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/tree_small_02.png?width=512&height=512",
-      "downloadable": true,
-      "author": "Rico Cilliers",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "gltf",
-        "blend",
-        "fbx",
-        "usd"
-      ],
-      "maxResolution": "8k",
-      "polyCount": 4652585
-    },
-    {
       "id": "blenderkit:68330ea8-024e-4c7e-b007-aa456a564e0d",
       "provider": "blenderkit",
       "title": "Large Tropical Indoor Plant with Pot",
@@ -749,6 +724,26 @@
         "attributionRequired": true
       },
       "free": true
+    },
+    {
+      "id": "scenario:scenario_asset_38H2VuMiXnBwPFj7p5WbE48k",
+      "provider": "scenario",
+      "title": "A low-poly stylized succulent plant in a terracotta pot, faceted…",
+      "type": "model",
+      "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/tree/main/assets/scenario_asset_38H2VuMiXnBwPFj7p5WbE48k",
+      "thumbnailUrl": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_38H2VuMiXnBwPFj7p5WbE48k/preview.jpg",
+      "downloadable": true,
+      "author": "Scenario",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ]
     }
   ]
 }

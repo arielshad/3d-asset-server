@@ -29,7 +29,7 @@
       "Elf toymaker"
     ]
   },
-  "updatedAt": "2026-12-08T15:54:26.248Z",
+  "updatedAt": "2026-12-10T20:10:02.286Z",
   "assets": [
     {
       "id": "opengameart:lowpoly-animated-farm-animal-pack",
@@ -481,23 +481,6 @@
       "rigged": true
     },
     {
-      "id": "cgtrader:cute-bunny-772af610-f9f8-47c2-a8b8-7adcca89dc48",
-      "provider": "cgtrader",
-      "title": "Cute Bunny",
-      "type": "model",
-      "url": "https://www.cgtrader.com/free-3d-models/animal/mammal/cute-bunny-772af610-f9f8-47c2-a8b8-7adcca89dc48",
-      "thumbnailUrl": "https://media.cgtrader.com/variants/w5kFfH3E7WS6xwhJqjSH9Csp/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/01.jpg",
-      "downloadable": false,
-      "free": true,
-      "formats": [
-        "blend",
-        "gltf",
-        "fbx",
-        "obj",
-        "dae"
-      ]
-    },
-    {
       "id": "itchio:metroindio7/3dshapestuber-animal-pack",
       "provider": "itchio",
       "title": "3dShapesTuber animal pack",
@@ -649,6 +632,26 @@
       ],
       "polyCount": 4908,
       "rigged": true
+    },
+    {
+      "id": "scenario:scenario_asset_VNYgtKLLhpbUZ6XZgGmDT4pv",
+      "provider": "scenario",
+      "title": "A cloaked, skeletal figure with animal horns holds a staff adorned…",
+      "type": "model",
+      "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/tree/main/assets/scenario_asset_VNYgtKLLhpbUZ6XZgGmDT4pv",
+      "thumbnailUrl": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_VNYgtKLLhpbUZ6XZgGmDT4pv/preview.jpg",
+      "downloadable": true,
+      "author": "Scenario",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ]
     }
   ]
 }

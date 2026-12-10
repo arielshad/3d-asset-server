@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-11-19T13:53:54.253Z",
+  "updatedAt": "2026-12-10T20:11:41.152Z",
   "assets": [
     {
       "id": "itchio:brokenvector/low-poly-tree-pack",
@@ -30,29 +30,6 @@
       "downloadable": false,
       "author": "Aumarka",
       "free": true
-    },
-    {
-      "id": "polyfork:ornamental-front-yard-tree-c6781a",
-      "provider": "polyfork",
-      "title": "Ornamental Front-Yard Tree",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/ornamental-front-yard-tree-c6781a",
-      "thumbnailUrl": "https://polyfork.dev/files/ornamental-front-yard-tree-c6781a/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 526
     },
     {
       "id": "quaternius:stylizedtree",
@@ -626,6 +603,29 @@
         "glb"
       ],
       "polyCount": 565
+    },
+    {
+      "id": "sketchfab:e3f65928d91c419693957ec585713086",
+      "provider": "sketchfab",
+      "title": "Low-Poly PBR Oak Tree",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-e3f65928d91c419693957ec585713086",
+      "thumbnailUrl": "https://media.sketchfab.com/models/e3f65928d91c419693957ec585713086/thumbnails/4d774c00424d4964b7c3d1cf9d041727/71cba6c959474bd0a227d6400d52fcea.jpeg",
+      "downloadable": false,
+      "author": "Stuffin3D.com",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 26189
     }
   ]
 }
