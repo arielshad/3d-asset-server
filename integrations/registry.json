@@ -1095,6 +1095,32 @@
       "homepage": "https://www.dutchskies360.com",
       "checkedAt": "2026-12-09",
       "reason": "Shopify print store with a single limited-edition print product and no downloadable HDRI catalogue"
+    },
+    {
+      "name": "Boracity",
+      "homepage": "https://www.boracity.com",
+      "checkedAt": "2026-12-11",
+      "reason": "Cloudflare managed challenge blocks automated access; free tier capped at 9 downloads per day"
+    },
+    {
+      "name": "AITextured",
+      "homepage": "https://aitextured.com",
+      "checkedAt": "2026-12-11",
+      "reason": "AI-generated texture catalogue (generated_textures paths), not a real scanned or authored catalogue"
+    },
+    {
+      "name": "Episcura",
+      "homepage": "https://www.episcura.com",
+      "checkedAt": "2026-12-11",
+      "reason": "site down: domain now redirects to an unrelated site and TLS fails",
+      "recheckAfter": "2027-03-11"
+    },
+    {
+      "name": "Mari Texture Library",
+      "homepage": "https://www.cgchannel.com/tag/kevin-san/",
+      "checkedAt": "2026-12-11",
+      "reason": "licence unclear and no public search API found; source page returned 403",
+      "recheckAfter": "2027-03-11"
     }
   ]
 }
