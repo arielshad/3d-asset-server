@@ -15,7 +15,7 @@
       "preview for"
     ]
   },
-  "updatedAt": "2026-12-24T11:57:20.327Z",
+  "updatedAt": "2026-12-25T11:47:58.441Z",
   "assets": [
     {
       "id": "polyhaven:rock_moss_set_02",
@@ -48,7 +48,7 @@
       "title": "Rocks",
       "type": "model",
       "url": "https://www.blendkit.com/asset-gallery-detail/11e7b11c-87ac-4aa0-b2da-aa3b00ced7ad/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/4ced12f8802143d78a3f270600510a42/files/thumbnail_adad3069-ce87-4888-932c-e16bf0a001f7.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/4ced12f8802143d78a3f270600510a42/files/thumbnail_adad3069-ce87-4888-932c-e16bf0a001f7.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Patrik",
       "license": {
@@ -128,7 +128,7 @@
       "title": "Rock Rugged Arch Formation",
       "type": "model",
       "url": "https://www.blendkit.com/asset-gallery-detail/505d1690-43a2-4dc3-8a26-a7da9485105e/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/f4ac05c5d876422188ec5a9223ac27d1/files/thumbnail_d9b95fe5-b0b6-4c96-8e4a-aa3b7cd89d29.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/f4ac05c5d876422188ec5a9223ac27d1/files/thumbnail_d9b95fe5-b0b6-4c96-8e4a-aa3b7cd89d29.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "EB Adventure Photoscans",
       "license": {
@@ -292,7 +292,7 @@
       "title": "Mossy Boulder Rock",
       "type": "model",
       "url": "https://www.blendkit.com/asset-gallery-detail/8ab9b241-1d30-41a8-8673-2a5aa4f8ef47/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/8cd8385080e645c5b1414e5bc17fb7b4/files/thumbnail_0c0a0a6d-cfad-4b74-9d9a-c40cbbd87d9b.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/8cd8385080e645c5b1414e5bc17fb7b4/files/thumbnail_0c0a0a6d-cfad-4b74-9d9a-c40cbbd87d9b.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Guinter Ramos",
       "license": {
@@ -356,7 +356,7 @@
       "title": "Big Flat Rock",
       "type": "model",
       "url": "https://www.blendkit.com/asset-gallery-detail/4391bbfc-5ecf-4cbc-91f4-ba7caa2b7d05/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/1b797a314d9641439dfd42e3b6a3b9a3/files/thumbnail_34d45037-328a-46f1-9d71-fd16769c928b.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/1b797a314d9641439dfd42e3b6a3b9a3/files/thumbnail_34d45037-328a-46f1-9d71-fd16769c928b.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Tedd Šámal",
       "license": {
@@ -719,23 +719,18 @@
       "polyCount": 659
     },
     {
-      "id": "wikimediacommons:Tripod_Rock_3D_Model.stl",
-      "provider": "wikimediacommons",
-      "title": "Tripod Rock 3D Model",
+      "id": "cgtrader:8k-mountain-rock-scan-a",
+      "provider": "cgtrader",
+      "title": "Mountain Rock Scan A",
       "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:Tripod_Rock_3D_Model.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Tripod_Rock_3D_Model.stl/960px-Tripod_Rock_3D_Model.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Zofrea1",
-      "license": {
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
+      "url": "https://www.cgtrader.com/free-3d-models/exterior/landscape/8k-mountain-rock-scan-a",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/LJB9jyvQpFjKwKYSMuCLxNWX/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/mountain-rock-scan-a-3d-model-low-poly-obj-fbx-ztl.jpg",
+      "downloadable": false,
       "free": true,
       "formats": [
-        "stl"
+        "ztl",
+        "obj",
+        "fbx"
       ]
     }
   ]

@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-10-17T08:48:24.507Z",
+  "updatedAt": "2026-12-25T11:47:39.032Z",
   "assets": [
     {
       "id": "polyhaven:marble_01",
@@ -41,7 +41,7 @@
       "title": "Onyx marble",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/b55555d2-1fb1-4540-8b26-a676c2cf4a9b/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/883c0cc54be94f878eeb8d03231be12b/files/thumbnail_61de8833-2bdf-43a4-ad88-42dd37f362d4.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/883c0cc54be94f878eeb8d03231be12b/files/thumbnail_61de8833-2bdf-43a4-ad88-42dd37f362d4.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "antoine f",
       "license": {
@@ -430,7 +430,7 @@
       "title": "Travertine marble",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/2666c9a1-f08e-431b-b4f9-25413028a952/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/1081288de2b44d549f2f4a6e072f33ec/files/thumbnail_43cda1d5-b766-4cbc-af4f-859e2d72060b.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/1081288de2b44d549f2f4a6e072f33ec/files/thumbnail_43cda1d5-b766-4cbc-af4f-859e2d72060b.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "antoine f",
       "license": {
@@ -580,7 +580,7 @@
       "title": "Black Marble Floor Tiling",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/96bfd28d-45eb-4616-86c0-a077f6dba2f4/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/81837edabd7b4fd1b3b7f04bd2f14b20/files/thumbnail_8fc8fa72-2d5a-46df-9b6b-d8a9b6a19034.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/81837edabd7b4fd1b3b7f04bd2f14b20/files/thumbnail_8fc8fa72-2d5a-46df-9b6b-d8a9b6a19034.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Share Textures",
       "license": {

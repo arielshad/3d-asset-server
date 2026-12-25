@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-18T10:47:57.104Z",
+  "updatedAt": "2026-12-25T11:46:55.147Z",
   "assets": [
     {
       "id": "polyhaven:concrete_floor_worn_001",
@@ -180,7 +180,7 @@
       "title": "Concrete",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/dd24a3f3-c195-4dc2-8706-d88580641154/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/36c04697aa80469390766698b68f4008/files/thumbnail_b6fd6f9d-143a-414e-8ec7-8ae07e4e85cc.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/36c04697aa80469390766698b68f4008/files/thumbnail_b6fd6f9d-143a-414e-8ec7-8ae07e4e85cc.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Alexandr Droid",
       "license": {

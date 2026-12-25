@@ -19,7 +19,7 @@
       "DeadFloor"
     ]
   },
-  "updatedAt": "2026-12-07T20:02:02.653Z",
+  "updatedAt": "2026-12-25T11:47:00.108Z",
   "assets": [
     {
       "id": "blenderkit:30392eeb-2126-46ea-8193-1bfc589d98d0",
@@ -27,7 +27,7 @@
       "title": "Grass Dirt Clovers (Cycles)",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/30392eeb-2126-46ea-8193-1bfc589d98d0/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/c98b5e4428be46708b1ea3e9cbe18122/files/thumbnail_14484e34-cade-45d9-a4a0-e08ba138b34f.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/c98b5e4428be46708b1ea3e9cbe18122/files/thumbnail_14484e34-cade-45d9-a4a0-e08ba138b34f.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "z1",
       "license": {
@@ -90,7 +90,7 @@
       "title": "Dirt Ground Material",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/7d2d25a9-6947-497f-acb9-8a0dc006cb14/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/48ef0a06897c427cb369bc9b5d97018e/files/thumbnail_dc38dff6-d6e8-48bc-aee7-7f8ae21d6dde.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/48ef0a06897c427cb369bc9b5d97018e/files/thumbnail_dc38dff6-d6e8-48bc-aee7-7f8ae21d6dde.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Matheus Godoi",
       "license": {
@@ -113,17 +113,6 @@
       "url": "https://opengameart.org/content/simple-seamless-tiles-of-dirt-and-sand",
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/Dirt%201%20.png",
       "downloadable": true,
-      "free": true
-    },
-    {
-      "id": "itchio:tempisq/dirt-vol1",
-      "provider": "itchio",
-      "title": "Dirt Grounds Vol.1",
-      "type": "texture",
-      "url": "https://tempisq.itch.io/dirt-vol1",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzI4OTI3ODgzLnBuZw==/315x250%23c/em1yMu.png",
-      "downloadable": false,
-      "author": "tempisq",
       "free": true
     },
     {
@@ -190,7 +179,7 @@
       "title": "Stylized Dirt",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/c2fdb05d-d991-450f-8b6b-7f4338be4c68/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/62af0d7a41d54b8db70c6d2983d38d27/files/thumbnail_f9785907-789f-4c7f-ab2f-1577a1359f05.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/62af0d7a41d54b8db70c6d2983d38d27/files/thumbnail_f9785907-789f-4c7f-ab2f-1577a1359f05.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Julio Sillet",
       "license": {
@@ -316,7 +305,7 @@
       "title": "Stylized Grass And Dirt",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/4ec932e0-3255-4c00-80d5-12e572fb20e3/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/2cd12f0e5f22446286c3e18fbc9ca5f6/files/thumbnail_1998dd4b-0481-404a-8fa9-f97d2f12041d.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/2cd12f0e5f22446286c3e18fbc9ca5f6/files/thumbnail_1998dd4b-0481-404a-8fa9-f97d2f12041d.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Julio Sillet",
       "license": {
@@ -471,7 +460,7 @@
       "title": "Dirt and Rock Ground Path",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/170d6ae2-7222-4917-ad18-4ef077621da7/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/35257bcf208f4861a42789eb1e1ba36c/files/thumbnail_7d4a956f-367c-414b-8195-b59928697f9a.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/35257bcf208f4861a42789eb1e1ba36c/files/thumbnail_7d4a956f-367c-414b-8195-b59928697f9a.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "EB Adventure Photoscans",
       "license": {
@@ -642,7 +631,7 @@
       "title": "Grass Lawn Dirt",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/50a60c64-b940-41b4-b3e0-d8a6ac19746e/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/2b758d386a294e0c9d76889bd2344408/files/thumbnail_7ede23c0-1ee9-4cfd-88b2-33ebdf2c34d5.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/2b758d386a294e0c9d76889bd2344408/files/thumbnail_7ede23c0-1ee9-4cfd-88b2-33ebdf2c34d5.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "James Middleton",
       "license": {
@@ -656,6 +645,27 @@
         "blend"
       ],
       "maxResolution": "4k"
+    },
+    {
+      "id": "ambientcg:Sign031B",
+      "provider": "ambientcg",
+      "title": "Sign 031 B",
+      "type": "material",
+      "url": "https://ambientcg.com/a/Sign031B",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Sign031B.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "8k"
     }
   ]
 }

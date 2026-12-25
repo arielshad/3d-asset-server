@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-21T12:21:36.022Z",
+  "updatedAt": "2026-12-25T11:47:16.503Z",
   "assets": [
     {
       "id": "blenderkit:0f1918d7-7350-43a8-a012-469ddc446b35",
@@ -15,7 +15,7 @@
       "title": "Kitchen Furniture",
       "type": "model",
       "url": "https://www.blendkit.com/asset-gallery-detail/0f1918d7-7350-43a8-a012-469ddc446b35/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/6c4d7a80baab41a4b8fe066134d2f7f5/files/thumbnail_e39d86db-2d45-485b-91b9-969de9811cce.png.512x512_q85_crop-%2C.jpg",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/6c4d7a80baab41a4b8fe066134d2f7f5/files/thumbnail_e39d86db-2d45-485b-91b9-969de9811cce.png.512x512_q85_crop-%2C.jpg",
       "downloadable": true,
       "author": "Abubakr Hamidov",
       "license": {
@@ -60,7 +60,7 @@
       "title": "Modern Kitchen Furniture Set Minimalist",
       "type": "model",
       "url": "https://www.blendkit.com/asset-gallery-detail/34d86962-61f9-4903-a981-564941ff9632/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/e3e2bc7b27bd42df82fabe19bc99254e/files/thumbnail_2fb7c429-cf0b-4a9a-99f3-982255000e07.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/e3e2bc7b27bd42df82fabe19bc99254e/files/thumbnail_2fb7c429-cf0b-4a9a-99f3-982255000e07.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Zulian Firmansyah",
       "license": {
@@ -130,7 +130,7 @@
       "title": "Small kitchen furniture set",
       "type": "model",
       "url": "https://www.blendkit.com/asset-gallery-detail/77ff235a-cf20-4407-b830-ac5d7126b5b5/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/b415983979004ee5a96775fb38c672ad/files/thumbnail_3526ebcb-db88-40a0-850b-d41d7a088088.jpg.512x512_q85_crop-%2C.jpg",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/b415983979004ee5a96775fb38c672ad/files/thumbnail_3526ebcb-db88-40a0-850b-d41d7a088088.jpg.512x512_q85_crop-%2C.jpg",
       "downloadable": true,
       "author": "Paweł Wałasiewicz",
       "license": {
@@ -180,7 +180,7 @@
       "title": "Wenge Finish Nightstand Wooden Bedside Table 2 Drawer End Side Storage Furniture",
       "type": "model",
       "url": "https://www.blendkit.com/asset-gallery-detail/28249b5c-0b99-4759-bfd9-32a0e05c7e22/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/10822725247c41a58ab8c6bdc248870a/files/thumbnail_2e3bc60a-0ded-43e1-b92e-be8e4fcc0355.jpg.512x512_q85_crop-%2C.jpg",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/10822725247c41a58ab8c6bdc248870a/files/thumbnail_2e3bc60a-0ded-43e1-b92e-be8e4fcc0355.jpg.512x512_q85_crop-%2C.jpg",
       "downloadable": true,
       "author": "Squid Paster",
       "license": {
@@ -236,17 +236,6 @@
         "commercialUse": true,
         "attributionRequired": false
       },
-      "free": true
-    },
-    {
-      "id": "itchio:tmtenma/little-cozy-room",
-      "provider": "itchio",
-      "title": "Little Cozy Room — Cozy 3D Furniture & Decor + Matching Icons",
-      "type": "model",
-      "url": "https://tmtenma.itch.io/little-cozy-room",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzMwNDA2NDM5LnBuZw==/315x250%23c/GLM1Ip.png",
-      "downloadable": false,
-      "author": "TMTenma",
       "free": true
     },
     {
@@ -332,7 +321,7 @@
       "title": "Bathroom Furniture Set",
       "type": "model",
       "url": "https://www.blendkit.com/asset-gallery-detail/8ec4fc81-166e-4d33-83bf-e985335ccadc/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/03ef9abe3280459d8b33d959c0446523/files/thumbnail_5fc1af8d-3131-498c-ae7f-ae05c584cd60.jpg.512x512_q85_crop-%2C.jpg",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/03ef9abe3280459d8b33d959c0446523/files/thumbnail_5fc1af8d-3131-498c-ae7f-ae05c584cd60.jpg.512x512_q85_crop-%2C.jpg",
       "downloadable": true,
       "author": "Nobody",
       "license": {
@@ -585,7 +574,7 @@
       "title": "Office Desk | Table Furniture",
       "type": "model",
       "url": "https://www.blendkit.com/asset-gallery-detail/c698e635-51b6-46e6-99bc-9105286ed060/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/3787f1446e5c442191a98781380d022c/files/thumbnail_02eca1ac-8749-4623-8a15-9c420757b5f0.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/3787f1446e5c442191a98781380d022c/files/thumbnail_02eca1ac-8749-4623-8a15-9c420757b5f0.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Wondie A.",
       "license": {
@@ -651,6 +640,23 @@
       "type": "model",
       "url": "https://app.gazebosim.org/GoogleResearch/fuel/models/PARENT_ROOM_FURNITURE_SET_1_DLKEy8H4mwK",
       "thumbnailUrl": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/PARENT_ROOM_FURNITURE_SET_1_DLKEy8H4mwK/tip/files/thumbnails/0.jpg",
+      "downloadable": true,
+      "author": "GoogleResearch",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true
+    },
+    {
+      "id": "gazebofuel:GoogleResearch:PARENT_ROOM_FURNITURE_SET_1",
+      "provider": "gazebofuel",
+      "title": "PARENT ROOM FURNITURE SET 1",
+      "type": "model",
+      "url": "https://app.gazebosim.org/GoogleResearch/fuel/models/PARENT_ROOM_FURNITURE_SET_1",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/PARENT_ROOM_FURNITURE_SET_1/tip/files/thumbnails/0.jpg",
       "downloadable": true,
       "author": "GoogleResearch",
       "license": {

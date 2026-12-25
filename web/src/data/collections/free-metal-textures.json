@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-11-23T15:22:05.693Z",
+  "updatedAt": "2026-12-25T11:47:43.018Z",
   "assets": [
     {
       "id": "polyhaven:metal_plate",
@@ -41,7 +41,7 @@
       "title": "Old Metal (Rust Metal)",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/e0353592-36d2-4744-84b8-9ebf6df638f3/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/5c656d73da8b48bc9e36d06d4cddd303/files/thumbnail_d502b0c7-f5a0-4da2-bb24-c25ae460f059.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/5c656d73da8b48bc9e36d06d4cddd303/files/thumbnail_d502b0c7-f5a0-4da2-bb24-c25ae460f059.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "yossif kh",
       "license": {
@@ -642,7 +642,7 @@
       "title": "Iridescent Rainbow Metal",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/ca440914-de3a-4d33-a5d7-1ce1337ea368/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/63be5219d8ce480cbd63af6f2c88a9d7/files/thumbnail_43f06c67-fb45-419d-a1aa-63e9dc2109db.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/63be5219d8ce480cbd63af6f2c88a9d7/files/thumbnail_43f06c67-fb45-419d-a1aa-63e9dc2109db.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Paco Salas",
       "license": {

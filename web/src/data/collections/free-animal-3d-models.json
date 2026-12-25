@@ -29,7 +29,7 @@
       "Elf toymaker"
     ]
   },
-  "updatedAt": "2026-12-24T11:55:59.803Z",
+  "updatedAt": "2026-12-25T11:46:40.784Z",
   "assets": [
     {
       "id": "opengameart:lowpoly-animated-farm-animal-pack",
@@ -105,7 +105,7 @@
       "title": "Wooden toy animal",
       "type": "model",
       "url": "https://www.blendkit.com/asset-gallery-detail/40846456-03dc-4b00-8306-edd747d03b12/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/eef080798026487fbfc9bb1c48817648/files/thumbnail_68e3fc77-ab01-4057-83dc-817d6318cda8.jpg.512x512_q85_crop-%2C.jpg",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/eef080798026487fbfc9bb1c48817648/files/thumbnail_68e3fc77-ab01-4057-83dc-817d6318cda8.jpg.512x512_q85_crop-%2C.jpg",
       "downloadable": true,
       "author": "Blendkit Community",
       "license": {
@@ -303,7 +303,7 @@
       "title": "Spider (Rigged, Animated & Fur)",
       "type": "model",
       "url": "https://www.blendkit.com/asset-gallery-detail/72f27245-d3fc-447b-b556-76b762a7e858/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/0d9422aac41d4e15a1dc3ac2922d6cd0/files/thumbnail_96f033a0-92b1-40df-ba83-66d8579bf85b.jpg.512x512_q85_crop-%2C.jpg",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/0d9422aac41d4e15a1dc3ac2922d6cd0/files/thumbnail_96f033a0-92b1-40df-ba83-66d8579bf85b.jpg.512x512_q85_crop-%2C.jpg",
       "downloadable": true,
       "author": "Nik Kottmann",
       "license": {
@@ -574,12 +574,12 @@
       ]
     },
     {
-      "id": "polyfork:pomeranian-base",
+      "id": "polyfork:nine-headed-hydra-def8bf",
       "provider": "polyfork",
-      "title": "Pomeranian",
+      "title": "Nine-Headed Hydra",
       "type": "model",
-      "url": "https://polyfork.dev/asset/pomeranian-base",
-      "thumbnailUrl": "https://polyfork.dev/files/pomeranian-base/renders/hero.png",
+      "url": "https://polyfork.dev/asset/nine-headed-hydra-def8bf",
+      "thumbnailUrl": "https://polyfork.dev/files/nine-headed-hydra-def8bf/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -594,16 +594,16 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 2788,
+      "polyCount": 5876,
       "rigged": true
     },
     {
-      "id": "polyfork:songbird-base",
+      "id": "polyfork:nine-headed-hydra-base",
       "provider": "polyfork",
-      "title": "Songbird",
+      "title": "Nine headed hydra",
       "type": "model",
-      "url": "https://polyfork.dev/asset/songbird-base",
-      "thumbnailUrl": "https://polyfork.dev/files/songbird-base/renders/hero.png",
+      "url": "https://polyfork.dev/asset/nine-headed-hydra-base",
+      "thumbnailUrl": "https://polyfork.dev/files/nine-headed-hydra-base/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -618,16 +618,16 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 1996,
+      "polyCount": 5876,
       "rigged": true
     },
     {
-      "id": "polyfork:terracotta-warrior-base",
+      "id": "polyfork:corgi-base",
       "provider": "polyfork",
-      "title": "Terracotta warrior",
+      "title": "Corgi",
       "type": "model",
-      "url": "https://polyfork.dev/asset/terracotta-warrior-base",
-      "thumbnailUrl": "https://polyfork.dev/files/terracotta-warrior-base/renders/hero.png",
+      "url": "https://polyfork.dev/asset/corgi-base",
+      "thumbnailUrl": "https://polyfork.dev/files/corgi-base/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -642,7 +642,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 4994,
+      "polyCount": 2656,
       "rigged": true
     }
   ]

@@ -13,7 +13,7 @@
       "Decal"
     ]
   },
-  "updatedAt": "2026-11-23T15:20:14.553Z",
+  "updatedAt": "2026-12-25T11:46:44.683Z",
   "assets": [
     {
       "id": "polyhaven:asphalt_02",
@@ -46,7 +46,7 @@
       "title": "Cracked asphalt road",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/c6874d16-a358-4961-b4ca-43bf078f0c01/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/1f5703d352c94d799cc378770342e9aa/files/thumbnail_2182c8ca-34b8-4077-a0f5-1d8bcb354b58.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/1f5703d352c94d799cc378770342e9aa/files/thumbnail_2182c8ca-34b8-4077-a0f5-1d8bcb354b58.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Steffen",
       "license": {
@@ -143,17 +143,6 @@
       "maxResolution": "4k"
     },
     {
-      "id": "itchio:tempisq/asphalt-vol1",
-      "provider": "itchio",
-      "title": "Asphalt Vol.1",
-      "type": "texture",
-      "url": "https://tempisq.itch.io/asphalt-vol1",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzI4OTI3NjU0LnBuZw==/315x250%23c/NWFLMv.png",
-      "downloadable": false,
-      "author": "tempisq",
-      "free": true
-    },
-    {
       "id": "threedtextures:asphalt-006",
       "provider": "threedtextures",
       "title": "Asphalt 006",
@@ -201,7 +190,7 @@
       "title": "Realistic Asphalt",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/e512c8e4-d202-44dc-a947-d5ccfe166751/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/6a47fbb7a5454387a6292daf17fd8d7b/files/thumbnail_ece5fb47-6094-4fa0-b27c-6404ae6635cb.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/6a47fbb7a5454387a6292daf17fd8d7b/files/thumbnail_ece5fb47-6094-4fa0-b27c-6404ae6635cb.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "RADHUNANDAN",
       "license": {
@@ -396,7 +385,7 @@
       "title": "Asphalt Road",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/ed421fb2-d83d-4ba4-9c03-5e37f1b1a13c/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/604296017e794f41929e4efe4b4bc99f/files/thumbnail_179aed7b-0bbc-4d67-91b8-229e4607ee5f.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/604296017e794f41929e4efe4b4bc99f/files/thumbnail_179aed7b-0bbc-4d67-91b8-229e4607ee5f.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "PBRPX",
       "license": {
@@ -613,7 +602,7 @@
       "title": "Dark street or road asphalt concrete",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/11deb3b9-afc1-4354-bed8-24687ffcd65d/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/1429ba486bb644139f189533a5df974f/files/thumbnail_f7eadfbf-61a5-4b72-b4f7-5360cab80dce.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/1429ba486bb644139f189533a5df974f/files/thumbnail_f7eadfbf-61a5-4b72-b4f7-5360cab80dce.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Steffen",
       "license": {
@@ -650,7 +639,7 @@
       "title": "Procedural Asphalt (Cycles)",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/53830ec4-8f02-46f0-89e9-0a1eb6d52c64/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/b48c1f7d99c24707b26bed086d695f6d/files/thumbnail_580ea627-994f-461c-98f8-790d24343dd1.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/b48c1f7d99c24707b26bed086d695f6d/files/thumbnail_580ea627-994f-461c-98f8-790d24343dd1.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Texture Wizard",
       "license": {
@@ -663,6 +652,22 @@
       "formats": [
         "blend"
       ]
+    },
+    {
+      "id": "sharetextures:asphalt_13",
+      "provider": "sharetextures",
+      "title": "Asphalt 13",
+      "type": "material",
+      "url": "https://www.sharetextures.com/textures/road/asphalt_13",
+      "thumbnailUrl": "https://images.sharetextures.com/u/asphalt_13-min.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0 (ShareTextures custom terms)",
+        "url": "https://www.sharetextures.com/p/license",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
     }
   ]
 }

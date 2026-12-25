@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-21T15:54:01.067Z",
+  "updatedAt": "2026-12-25T11:48:26.135Z",
   "assets": [
     {
       "id": "polyhaven:wood_floor",
@@ -41,7 +41,7 @@
       "title": "Wood floor",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/33425f3f-b275-452a-8caf-9d6248f94bb9/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/a29cc61cb79a4139b814d77d1e0d62f5/files/thumbnail_d570a869-82bb-43e9-9355-1e2978e5c088.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/a29cc61cb79a4139b814d77d1e0d62f5/files/thumbnail_d570a869-82bb-43e9-9355-1e2978e5c088.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Nikhil G krishnan",
       "license": {
@@ -188,7 +188,7 @@
       "title": "Wood Floor Walnut",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/a739a62b-a0ed-4dc4-9c6f-c51912e9b167/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/dd21e3d11f484012902036b81dc353d7/files/thumbnail_1aa5fa73-494a-46a7-8375-119a9be654fa.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/dd21e3d11f484012902036b81dc353d7/files/thumbnail_1aa5fa73-494a-46a7-8375-119a9be654fa.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "James Middleton",
       "license": {
@@ -348,7 +348,7 @@
       "title": "Wood floor broken",
       "type": "material",
       "url": "https://www.blendkit.com/asset-gallery-detail/0374d4e6-da5f-40d5-8fba-1e0936e9a452/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/def989b4d853415f97462133fbfbcc57/files/thumbnail_3e8a1d43-1c1f-4e1c-bb0a-2e20b7abceed.png.512x512_q85_crop-%2C.png",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/def989b4d853415f97462133fbfbcc57/files/thumbnail_3e8a1d43-1c1f-4e1c-bb0a-2e20b7abceed.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Free poly",
       "license": {
