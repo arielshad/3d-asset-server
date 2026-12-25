@@ -1236,6 +1236,12 @@
       "homepage": "https://blenderboom.com",
       "reason": "mixed paid/credit WooCommerce store with a login for downloads, about 26 listings on the front page, and no upload newer than May 2020",
       "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "the3dai textures",
+      "homepage": "https://the3dai.com/ai-3d-texturing/blog/free-blender-assets",
+      "reason": "AI texturing tool vendor's blog; the sitemap lists no texture catalogue pages (textures path returns 404), so there is nothing to search",
+      "checkedAt": "2026-12-25"
     }
   ]
 }
