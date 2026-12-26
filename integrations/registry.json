@@ -1242,6 +1242,26 @@
       "homepage": "https://the3dai.com/ai-3d-texturing/blog/free-blender-assets",
       "reason": "AI texturing tool vendor's blog; the sitemap lists no texture catalogue pages (textures path returns 404), so there is nothing to search",
       "checkedAt": "2026-12-25"
+    },
+    {
+      "name": "OpenGameAsset.net",
+      "homepage": "https://opengameasset.net",
+      "reason": "robots.txt disallows /api/, daily download limits with VIP tier, unclear licences on user-uploaded packs, client-side loaded listings",
+      "checkedAt": "2026-12-26",
+      "recheckAfter": "2027-03-26"
+    },
+    {
+      "name": "Joshua Moody Game Assets",
+      "homepage": "https://gameassets.joshmoody.org",
+      "reason": "fewer than 60 assets in total, below the catalogue size worth searching",
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "name": "Paistra assets",
+      "homepage": "https://paistra.com/assets",
+      "reason": "robots.txt disallows /api and /assets/*/get, so downloads cannot be fetched automatically; Next.js app without a public search API",
+      "checkedAt": "2026-12-26",
+      "recheckAfter": "2027-03-26"
     }
   ]
 }
