@@ -17,7 +17,7 @@
       "Ground Tiles With Snow"
     ]
   },
-  "updatedAt": "2026-12-25T11:48:09.735Z",
+  "updatedAt": "2026-12-26T11:24:05.874Z",
   "assets": [
     {
       "id": "polyhaven:snow_02",
@@ -268,27 +268,6 @@
       },
       "free": true,
       "maxResolution": "4k"
-    },
-    {
-      "id": "blenderkit:554592a5-6716-46e9-bc63-c33339385bb9",
-      "provider": "blenderkit",
-      "title": "Snow",
-      "type": "material",
-      "url": "https://www.blendkit.com/asset-gallery-detail/554592a5-6716-46e9-bc63-c33339385bb9/",
-      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/a5351b8045044a27a0dac34dacb76ec2/files/thumbnail_136243c6-e441-4f69-9138-1f251709c14c.png.512x512_q85_crop-%2C.png",
-      "downloadable": true,
-      "author": "Infeeq",
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://www.blendkit.com/docs/licenses/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "blend"
-      ],
-      "maxResolution": "2k"
     },
     {
       "id": "ambientcg:Snow010A",
@@ -678,6 +657,26 @@
       "formats": [
         "png",
         "zip"
+      ]
+    },
+    {
+      "id": "blenderkit:9ffc1737-fde5-4e06-a2ce-7cc5b9613156",
+      "provider": "blenderkit",
+      "title": "Crystalline Sparkling Snow",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/9ffc1737-fde5-4e06-a2ce-7cc5b9613156/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/201e82ba292647398e1eac824b03d73c/files/thumbnail_588bcea0-f46a-43d3-82a1-1bcd251bc9e8.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Paco Salas",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
       ]
     }
   ]
