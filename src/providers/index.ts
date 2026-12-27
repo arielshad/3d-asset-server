@@ -8,6 +8,7 @@ import { gazebofuel } from "./gazebofuel.js";
 import { grab3d } from "./grab3d.js";
 import { hdrihub } from "./hdrihub.js";
 import { hdrmaps } from "./hdrmaps.js";
+import { horrd } from "./horrd.js";
 import { itchio } from "./itchio.js";
 import { kenney } from "./kenney.js";
 import { lazytextures } from "./lazytextures.js";
@@ -44,6 +45,7 @@ export const allProviders: Provider[] = [
   opensourceavatars,
   scenario,
   sketchfab,
+  horrd,
   gazebofuel,
   threedtextures,
   freestylized,

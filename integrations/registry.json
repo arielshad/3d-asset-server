@@ -231,6 +231,14 @@
       "access": "api",
       "addedAt": "2026-12-24",
       "addedBy": "agent"
+    },
+    {
+      "id": "horrd",
+      "name": "Horrd",
+      "homepage": "https://horrd.com/models/",
+      "access": "api",
+      "addedAt": "2026-12-27",
+      "addedBy": "agent"
     }
   ],
   "rejected": [
