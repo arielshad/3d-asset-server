@@ -1,6 +1,13 @@
 {
   "integrations": [
     {
+      "id": "horrd",
+      "name": "Horrd",
+      "homepage": "https://horrd.com/models/",
+      "addedAt": "2026-12-27",
+      "addedBy": "agent"
+    },
+    {
       "id": "opensourceavatars",
       "name": "Open Source Avatars",
       "homepage": "https://opensourceavatars.com",

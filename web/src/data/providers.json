@@ -221,6 +221,19 @@
     "supportsDownload": false
   },
   {
+    "id": "horrd",
+    "name": "Horrd",
+    "homepage": "https://horrd.com/models/",
+    "description": "CC0 Blender props with measured dimensions and GLB files. Download on the source site due to a shared daily file quota.",
+    "assetTypes": [
+      "model"
+    ],
+    "access": "api",
+    "pricing": "free",
+    "license": "CC0",
+    "supportsDownload": false
+  },
+  {
     "id": "gazebofuel",
     "name": "Gazebo Fuel",
     "homepage": "https://app.gazebosim.org",

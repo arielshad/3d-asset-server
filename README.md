@@ -2,7 +2,7 @@
   <img src="docs/images/banner.svg" width="100%" alt="3D Asset Server: one search box for 3D models, materials, textures, HDRIs and game assets. HTTP API, MCP server, web UI and CLI.">
 </p>
 
-**3d-asset-server** searches 29 asset sites at once and downloads what you pick, ready to drop
+**3d-asset-server** searches 30 asset sites at once and downloads what you pick, ready to drop
 into a game or a website. Use it from a browser, from `curl`, from the command line, or let your AI
 assistant drive it over MCP.
 
@@ -69,6 +69,7 @@ and a link to the same search on that site.
 | [Grab3D](https://grab3d.com) | Free models with PBR textures: props, characters, vehicles, nature, buildings | scrape (sitemap) | yes: GLB, FBX, Blend, USDZ, OBJ | CC0 |
 | [Open Source Avatars](https://opensourceavatars.com) | Rigged VRM avatar characters (100Avatars series) with FBX and voxel variants | API (catalogue) | yes: VRM / FBX from Arweave | CC0 |
 | [Sketchfab](https://sketchfab.com) | Community 3D models: scans, props, characters (CC0 subset) | API | no: downloads need a Sketchfab login | CC0 |
+| [Horrd](https://horrd.com/models/) | Measured GLB props for interiors and street scenes | API | no: shared daily file quota, download on site | CC0 |
 | [Scenario 3D Collection](https://huggingface.co/datasets/scenario-labs/3d-collection) | AI-generated models, voxels and Gaussian splats (Hugging Face dataset) | API (catalogue) | yes: GLB, Blend, FBX, VOX, SPZ / PLY from Hugging Face | CC-BY-4.0 (credit "Scenario") |
 | [Gazebo Fuel](https://app.gazebosim.org) | Simulation-ready models: furniture, props, buildings, vehicles, robots, scans | API | yes: model zips and Collada / OBJ / STL meshes | per model (CC0, CC-BY, CC-BY-SA, NC variants) |
 | [Wikimedia Commons](https://commons.wikimedia.org) | STL scans, anatomy, reconstructions and printable parts | API | yes: STL from Wikimedia's CDN | per file (CC0, public domain, CC-BY, CC-BY-SA) |

@@ -1,0 +1,44 @@
+{
+  "models": [
+    {
+      "id": "universal-city-h002-stackable-guest-chair-cc0",
+      "name": "Stackable guest chair",
+      "category": "Commercial interiors",
+      "group": "Interiors",
+      "triangles": 26752,
+      "measurementsMm": {
+        "width": 578.9,
+        "depth": 662.66,
+        "height": 802.53
+      },
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "universal-city-h054-event-folding-chair-cc0",
+      "name": "Event folding chair",
+      "category": "Stage lighting and audio equipment",
+      "group": "Events & media",
+      "triangles": 29296,
+      "measurementsMm": {
+        "width": 491.96,
+        "depth": 623.62,
+        "height": 807.64
+      },
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "third-chair",
+      "name": "Third chair",
+      "category": "Furniture",
+      "group": "Seating",
+      "license": "CC BY"
+    },
+    {
+      "id": "../bad",
+      "name": "Unknown chair",
+      "category": "Furniture",
+      "group": "Seating",
+      "license": "CC0-1.0"
+    }
+  ]
+}
